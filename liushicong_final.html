@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>刘诗聪 · 我在这个世界热爱</title>
+<meta name="description" content="刘诗聪的个人小站：日常、随笔、音乐。">
+<meta name="keywords" content="刘诗聪, 日常, 随笔, 音乐, lotudota">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0b0f13;
+    --text: #f1f5f9;
+    --muted: #9ca3af;
+    --card: #1f2937;
+    --accent: #f472b6;
+    --border: #374151;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;padding:0;
+    background:var(--bg);color:var(--text);
+    font-family:'Patrick Hand', cursive, sans-serif;
+    font-size:18px;line-height:1.7;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:800px;margin:0 auto;padding:2rem 1rem}
+  header{text-align:center;margin-bottom:2rem}
+  .name{font-size:2.2rem;font-weight:bold}
+  .tag{color:var(--muted);margin:.5rem 0 1rem}
+  .lang-toggle{position:fixed;top:1rem;right:1rem;padding:.4rem .8rem;border:1px solid var(--border);border-radius:8px;background:var(--card);cursor:pointer}
+  section{margin:2rem 0;padding:1.5rem;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+  h2{margin-top:0;font-size:1.5rem;color:var(--accent)}
+  footer{margin-top:2rem;padding:1rem;text-align:center;color:var(--muted);font-size:.9rem}
+  .list{margin-top:1rem;display:grid;gap:1rem}
+  .item{padding:.8rem;border:1px dashed var(--border);border-radius:10px}
+</style>
+</head>
+<body>
+<div class="container">
+  <button class="lang-toggle" onclick="toggleLang()">EN</button>
+
+  <header>
+    <div class="name" data-zh="刘诗聪" data-en="Liu Shicong">刘诗聪</div>
+    <div class="tag" data-zh="我在这个世界热爱 · 成年母亲" data-en="I love in this world · A grown mother">我在这个世界热爱 · 成年母亲</div>
+  </header>
+
+  <section id="about">
+    <h2 data-zh="关于我" data-en="About Me">关于我</h2>
+    <p data-zh="你好，我是刘诗聪。在这里，我记录日常、写点随笔、分享音乐。" 
+       data-en="Hello, I'm Liu Shicong. Here I record my daily life, write essays, and share music.">
+       你好，我是刘诗聪。在这里，我记录日常、写点随笔、分享音乐。</p>
+  </section>
+
+  <section id="daily">
+    <h2 data-zh="日常" data-en="Daily">日常</h2>
+    <div class="list">
+      <div class="item">
+        <div data-zh="今天的光很好" data-en="Today's Light is Beautiful">今天的光很好</div>
+        <p data-zh="写下三件小事：咖啡、笑声、十分钟的安静。" 
+           data-en="I wrote down three little things: coffee, laughter, and ten minutes of quiet.">
+           写下三件小事：咖啡、笑声、十分钟的安静。</p>
+      </div>
+      <div class="item">
+        <div data-zh="散步地图" data-en="Walking Map">散步地图</div>
+        <p data-zh="熟悉的路，多走两步，总会遇见新的风景。" 
+           data-en="On familiar paths, walking a bit further always leads to new scenery.">
+           熟悉的路，多走两步，总会遇见新的风景。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="essays">
+    <h2 data-zh="随笔" data-en="Essays">随笔</h2>
+    <div class="list">
+      <div class="item">
+        <div data-zh="关于“成年母亲”的练习" data-en="Notes on Being a Grown Mother">关于“成年母亲”的练习</div>
+        <p data-zh="力量与脆弱并存，学会对自己说：已经很好了。" 
+           data-en="Strength and vulnerability coexist. I learn to tell myself: it's already enough.">
+           力量与脆弱并存，学会对自己说：已经很好了。</p>
+      </div>
+      <div class="item">
+        <div data-zh="把日常写成诗" data-en="Writing Daily Life into Poetry">把日常写成诗</div>
+        <p data-zh="在喂养与被需要之间，留给自己片刻留白。" 
+           data-en="Between nurturing and being needed, I leave myself moments of blank space.">
+           在喂养与被需要之间，留给自己片刻留白。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="music">
+    <h2 data-zh="音乐" data-en="Music">音乐</h2>
+    <div class="list">
+      <div class="item">
+        <div data-zh="歌单 · 清晨" data-en="Playlist · Morning">歌单 · 清晨</div>
+        <p data-zh="适合在太阳升起时播放。可以放你喜欢的歌单链接。" 
+           data-en="Perfect for sunrise. You can add your favorite playlist links here.">
+           适合在太阳升起时播放。可以放你喜欢的歌单链接。</p>
+      </div>
+      <div class="item">
+        <div data-zh="那一年的旋律" data-en="Melody of That Year">那一年的旋律</div>
+        <p data-zh="一首歌就是一段时空胶囊。" 
+           data-en="A song is a capsule of time and space.">
+           一首歌就是一段时空胶囊。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-zh="联系" data-en="Contact">联系</h2>
+    <p><a href="mailto:shicong.l@gmail.com">shicong.l@gmail.com</a></p>
+    <p>Weibo: <a href="https://weibo.com/" target="_blank">@lotudota</a></p>
+    <p>Instagram: <a href="https://instagram.com/lotudota" target="_blank">@lotudota</a></p>
+  </section>
+
+  <footer>
+    <small>© <span id="y"></span> <span data-zh="刘诗聪" data-en="Liu Shicong">刘诗聪</span></small>
+  </footer>
+</div>
+
+<script>
+  let currentLang = 'zh';
+  function toggleLang(){
+    currentLang = currentLang === 'zh' ? 'en' : 'zh';
+    document.querySelectorAll('[data-zh]').forEach(el=>{
+      el.textContent = el.getAttribute(`data-${currentLang}`);
+    });
+    document.querySelector('.lang-toggle').textContent = currentLang === 'zh' ? 'EN' : '中文';
+  }
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
